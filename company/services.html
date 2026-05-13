@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Karyx Services — AI Solutions, Enterprise Software, Consulting & Custom Configurations." />
+  <title>Services — Karyx</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- Scan Lines Overlay -->
+  <div class="scan-lines"></div>
+
+  <!-- HUD Corners -->
+  <div class="hud-corner hud-corner--tl"></div>
+  <div class="hud-corner hud-corner--tr"></div>
+  <div class="hud-corner hud-corner--bl"></div>
+  <div class="hud-corner hud-corner--br"></div>
+
+  <div class="page-transition"><div class="curtain"></div><div class="curtain"></div><div class="curtain"></div><div class="curtain"></div><div class="curtain"></div></div>
+  <div class="page-loader" id="pageLoader"><div class="loader-logo">Karyx</div><div class="loader-bar"><div class="loader-bar-fill"></div></div></div>
+
+  <!-- Matrix Rain Background -->
+  <canvas class="matrix-rain" id="matrixRain"></canvas>
+
+  <div class="grid-bg"></div>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><div class="logo-icon">K</div><span>Karyx</span></a>
+      <div class="nav-links">
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="services.html" class="active">Services</a><a href="case-studies.html">Case Studies</a><a href="contact.html" class="nav-cta">Get in Touch</a>
+      </div>
+      <div class="nav-hamburger" id="navHamburger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+  <div class="nav-mobile-overlay" id="navMobile"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="case-studies.html">Case Studies</a><a href="contact.html">Contact</a></div>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero-content">
+        <div class="section-label reveal">Our Services</div>
+        <h1 class="section-title reveal reveal-delay-1" style="font-size: clamp(2.4rem, 5vw, 4rem);">
+          The Engine That Powers <span class="highlight">Your Vision</span>
+        </h1>
+        <p class="section-subtitle mx-auto reveal reveal-delay-2">From intelligent AI systems to enterprise-grade software and cloud infrastructure — we deliver the technology stack your organization needs.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Services Accordion -->
+  <section class="services-section">
+    <div class="container">
+      <div class="services-accordion">
+        <div class="accordion-item active reveal">
+          <div class="accordion-header">
+            <div class="accordion-header-left"><div class="accordion-number">01</div><h3 class="accordion-title">AI Solutions & Intelligent Systems</h3></div>
+            <div class="accordion-icon">+</div>
+          </div>
+          <div class="accordion-body"><div class="accordion-content">
+            <p class="accordion-desc">We design, train, and deploy production-grade AI systems that operate autonomously in real-world environments — from law enforcement surveillance to enterprise automation.</p>
+            <div class="service-features">
+              <div class="service-feature"><span class="check">✓</span> Real-time Surveillance & Monitoring</div>
+              <div class="service-feature"><span class="check">✓</span> Facial Recognition Systems</div>
+              <div class="service-feature"><span class="check">✓</span> Computer Vision Pipelines</div>
+              <div class="service-feature"><span class="check">✓</span> Predictive Analytics & Forecasting</div>
+              <div class="service-feature"><span class="check">✓</span> Agentic AI & Autonomous Systems</div>
+              <div class="service-feature"><span class="check">✓</span> LLM Integration & Fine-tuning</div>
+              <div class="service-feature"><span class="check">✓</span> Intelligent Data Processing</div>
+              <div class="service-feature"><span class="check">✓</span> NLP & Document Intelligence</div>
+            </div>
+          </div></div>
+        </div>
+
+        <div class="accordion-item reveal reveal-delay-1">
+          <div class="accordion-header">
+            <div class="accordion-header-left"><div class="accordion-number">02</div><h3 class="accordion-title">Enterprise Software Development</h3></div>
+            <div class="accordion-icon">+</div>
+          </div>
+          <div class="accordion-body"><div class="accordion-content">
+            <p class="accordion-desc">We build scalable, secure, and maintainable software systems — from pixel-perfect frontends to distributed backend architectures designed to serve millions.</p>
+            <div class="service-features">
+              <div class="service-feature"><span class="check">✓</span> Full-Stack Web Applications</div>
+              <div class="service-feature"><span class="check">✓</span> Native & Cross-Platform Mobile Apps</div>
+              <div class="service-feature"><span class="check">✓</span> Scalable Backend Architectures</div>
+              <div class="service-feature"><span class="check">✓</span> RESTful & GraphQL API Development</div>
+              <div class="service-feature"><span class="check">✓</span> Microservices & Event-Driven Systems</div>
+              <div class="service-feature"><span class="check">✓</span> Database Design & Optimization</div>
+              <div class="service-feature"><span class="check">✓</span> Real-time & WebSocket Applications</div>
+              <div class="service-feature"><span class="check">✓</span> Progressive Web Apps (PWA)</div>
+            </div>
+          </div></div>
+        </div>
+
+        <div class="accordion-item reveal reveal-delay-2">
+          <div class="accordion-header">
+            <div class="accordion-header-left"><div class="accordion-number">03</div><h3 class="accordion-title">Consulting & Custom Configurations</h3></div>
+            <div class="accordion-icon">+</div>
+          </div>
+          <div class="accordion-body"><div class="accordion-content">
+            <p class="accordion-desc">We help enterprises modernize, optimize, and secure their technology infrastructure — from digital transformation strategies to cloud migrations.</p>
+            <div class="service-features">
+              <div class="service-feature"><span class="check">✓</span> Digital Transformation Strategy</div>
+              <div class="service-feature"><span class="check">✓</span> Cloud Architecture & Migration</div>
+              <div class="service-feature"><span class="check">✓</span> Enterprise System Customization</div>
+              <div class="service-feature"><span class="check">✓</span> CI/CD Pipeline Setup</div>
+              <div class="service-feature"><span class="check">✓</span> Security Audits & Compliance</div>
+              <div class="service-feature"><span class="check">✓</span> Infrastructure as Code (IaC)</div>
+              <div class="service-feature"><span class="check">✓</span> Legacy System Modernization</div>
+              <div class="service-feature"><span class="check">✓</span> Performance Optimization</div>
+            </div>
+          </div></div>
+        </div>
+
+        <div class="accordion-item reveal reveal-delay-3">
+          <div class="accordion-header">
+            <div class="accordion-header-left"><div class="accordion-number">04</div><h3 class="accordion-title">Data Engineering & Analytics</h3></div>
+            <div class="accordion-icon">+</div>
+          </div>
+          <div class="accordion-body"><div class="accordion-content">
+            <p class="accordion-desc">Robust data pipelines, warehouses, and analytics platforms that transform raw data into actionable intelligence — from real-time streaming to batch processing.</p>
+            <div class="service-features">
+              <div class="service-feature"><span class="check">✓</span> Data Pipeline Architecture</div>
+              <div class="service-feature"><span class="check">✓</span> Real-time Stream Processing</div>
+              <div class="service-feature"><span class="check">✓</span> Data Warehouse Design</div>
+              <div class="service-feature"><span class="check">✓</span> Business Intelligence Dashboards</div>
+              <div class="service-feature"><span class="check">✓</span> ETL/ELT Workflows</div>
+              <div class="service-feature"><span class="check">✓</span> Data Governance & Quality</div>
+            </div>
+          </div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-separator"></div>
+
+  <!-- Process -->
+  <section class="pillars">
+    <div class="container">
+      <div class="text-center">
+        <div class="section-label reveal">How We Work</div>
+        <h2 class="section-title reveal reveal-delay-1">Our <span class="highlight">Process</span></h2>
+        <p class="section-subtitle mx-auto reveal reveal-delay-2">A battle-tested framework that delivers results — on time, on spec, and beyond expectations.</p>
+      </div>
+      <div class="pillars-grid" style="grid-template-columns: repeat(4, 1fr);">
+        <div class="pillar-card reveal text-center" style="transition-delay: 0s">
+          <div class="pillar-icon" style="margin: 0 auto 20px;">📋</div>
+          <div style="font-family: var(--font-display); font-size: 0.7rem; font-weight: 700; color: var(--accent-primary); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 12px;">Phase 01</div>
+          <h3 class="pillar-title">Discovery & Scoping</h3>
+          <p class="pillar-desc" style="font-size: 0.88rem;">Deep-dive into your requirements, constraints, and success metrics before writing a single line.</p>
+        </div>
+        <div class="pillar-card reveal text-center" style="transition-delay: 0.1s">
+          <div class="pillar-icon" style="margin: 0 auto 20px;">🎨</div>
+          <div style="font-family: var(--font-display); font-size: 0.7rem; font-weight: 700; color: var(--accent-primary); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 12px;">Phase 02</div>
+          <h3 class="pillar-title">Design & Prototype</h3>
+          <p class="pillar-desc" style="font-size: 0.88rem;">High-fidelity designs and interactive prototypes that let you experience the product first.</p>
+        </div>
+        <div class="pillar-card reveal text-center" style="transition-delay: 0.2s">
+          <div class="pillar-icon" style="margin: 0 auto 20px;">⚙️</div>
+          <div style="font-family: var(--font-display); font-size: 0.7rem; font-weight: 700; color: var(--accent-primary); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 12px;">Phase 03</div>
+          <h3 class="pillar-title">Build & Iterate</h3>
+          <p class="pillar-desc" style="font-size: 0.88rem;">Agile sprints with continuous delivery. Working demos and transparent reporting every week.</p>
+        </div>
+        <div class="pillar-card reveal text-center" style="transition-delay: 0.3s">
+          <div class="pillar-icon" style="margin: 0 auto 20px;">🚀</div>
+          <div style="font-family: var(--font-display); font-size: 0.7rem; font-weight: 700; color: var(--accent-primary); letter-spacing: 2px; text-transform: uppercase; margin-bottom: 12px;">Phase 04</div>
+          <h3 class="pillar-title">Deploy & Support</h3>
+          <p class="pillar-desc" style="font-size: 0.88rem;">Production deployment with monitoring, scaling, and 24/7 support. We don't disappear after launch.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="impact-teaser" style="padding-top: 0;">
+    <div class="container">
+      <div class="impact-teaser-inner reveal-scale text-center" style="padding: 60px;">
+        <div class="section-label" style="justify-content: center;">Your Project, Our Priority</div>
+        <h2 class="section-title">Ready to Build Something <span class="highlight">Extraordinary?</span></h2>
+        <p class="section-subtitle mx-auto" style="margin-bottom: 32px;">Tell us about your project and we'll scope a solution tailored to your exact needs.</p>
+        <a href="contact.html" class="btn btn-primary">Request a Consultation <span class="btn-arrow">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><div class="nav-logo"><div class="logo-icon">K</div><span>Karyx</span></div><p>End-to-end product development agency specializing in AI systems, enterprise software, and bespoke integrations.</p></div>
+        <div><h4 class="footer-heading">Navigation</h4><div class="footer-links"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Services</a><a href="case-studies.html">Case Studies</a><a href="contact.html">Contact</a></div></div>
+        <div><h4 class="footer-heading">Solutions</h4><div class="footer-links"><a href="services.html">AI Development</a><a href="services.html">Enterprise Software</a><a href="services.html">Cloud & DevOps</a><a href="services.html">Consulting</a></div></div>
+        <div><h4 class="footer-heading">Connect</h4><div class="footer-links"><a href="mailto:contact@karyx.co">contact@karyx.co</a><a href="contact.html">Request a Briefing</a></div></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 Karyx. All rights reserved.</p><div class="footer-socials"><a href="#" class="footer-social-link" aria-label="LinkedIn">in</a><a href="#" class="footer-social-link" aria-label="GitHub">gh</a><a href="#" class="footer-social-link" aria-label="X / Twitter">𝕏</a></div></div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

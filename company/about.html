@@ -1,0 +1,228 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="About Karyx — Our mission, vision, and the engineering rigor that sets us apart." />
+  <title>About Us — Karyx</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- Scan Lines Overlay -->
+  <div class="scan-lines"></div>
+
+  <!-- HUD Corners -->
+  <div class="hud-corner hud-corner--tl"></div>
+  <div class="hud-corner hud-corner--tr"></div>
+  <div class="hud-corner hud-corner--bl"></div>
+  <div class="hud-corner hud-corner--br"></div>
+
+  <div class="page-transition">
+    <div class="curtain"></div><div class="curtain"></div><div class="curtain"></div><div class="curtain"></div><div class="curtain"></div>
+  </div>
+
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-logo">Karyx</div>
+    <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+  </div>
+
+  <!-- Matrix Rain Background -->
+  <canvas class="matrix-rain" id="matrixRain"></canvas>
+
+  <div class="grid-bg"></div>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><div class="logo-icon">K</div><span>Karyx</span></a>
+      <div class="nav-links">
+        <a href="index.html">Home</a>
+        <a href="about.html" class="active">About</a>
+        <a href="services.html">Services</a>
+        <a href="case-studies.html">Case Studies</a>
+        <a href="contact.html" class="nav-cta">Get in Touch</a>
+      </div>
+      <div class="nav-hamburger" id="navHamburger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+
+  <div class="nav-mobile-overlay" id="navMobile">
+    <a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="case-studies.html">Case Studies</a><a href="contact.html">Contact</a>
+  </div>
+
+  <!-- ==================== PAGE HERO ==================== -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero-content">
+        <div class="section-label reveal">About Karyx</div>
+        <h1 class="section-title reveal reveal-delay-1" style="font-size: clamp(2.4rem, 5vw, 4rem);">
+          Building the Infrastructure <span class="highlight">Behind Intelligence</span>
+        </h1>
+        <p class="section-subtitle mx-auto reveal reveal-delay-2">
+          We are a product development agency born from the belief that critical systems deserve world-class engineering. Every line of code we ship is built for performance, security, and scale.
+        </p>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== MISSION ==================== -->
+  <section class="about-content">
+    <div class="container">
+      <div class="about-grid">
+        <div class="about-text">
+          <div class="section-label reveal">Our Mission</div>
+          <h2 class="section-title reveal reveal-delay-1">
+            Secure. Scalable. <span class="highlight">Uncompromising.</span>
+          </h2>
+          <p class="reveal reveal-delay-2">Karyx was founded with a singular vision: to deliver technology solutions that enterprises and governments can trust with their most critical operations. We don't build prototypes — we build production systems that run 24/7 without fail.</p>
+          <p class="reveal reveal-delay-3">Our team combines deep expertise in artificial intelligence, systems architecture, and security engineering to create products that don't just work — they excel under the most demanding conditions.</p>
+          <p class="reveal reveal-delay-3">From real-time surveillance AI for law enforcement to scalable enterprise platforms handling millions of requests, every solution we deliver embodies our commitment to engineering excellence.</p>
+        </div>
+
+        <div class="advantage-list">
+          <div class="section-label reveal">The Karyx Advantage</div>
+
+          <div class="advantage-item reveal reveal-delay-1">
+            <div class="advantage-icon">🔄</div>
+            <div>
+              <div class="advantage-title">Full Lifecycle Ownership</div>
+              <div class="advantage-desc">From ideation and design to development, deployment, and maintenance — we handle every phase so you never deal with fragmented vendor chains.</div>
+            </div>
+          </div>
+
+          <div class="advantage-item reveal reveal-delay-2">
+            <div class="advantage-icon">🛡️</div>
+            <div>
+              <div class="advantage-title">Security-First Architecture</div>
+              <div class="advantage-desc">Enterprise-grade encryption, access controls, and compliance frameworks baked in from day one — not bolted on as an afterthought.</div>
+            </div>
+          </div>
+
+          <div class="advantage-item reveal reveal-delay-3">
+            <div class="advantage-icon">⚡</div>
+            <div>
+              <div class="advantage-title">AI-Native Engineering</div>
+              <div class="advantage-desc">Our engineers have deployed real-world AI in production — computer vision, NLP, predictive models, and agentic systems that operate autonomously at scale.</div>
+            </div>
+          </div>
+
+          <div class="advantage-item reveal reveal-delay-4">
+            <div class="advantage-icon">🏗️</div>
+            <div>
+              <div class="advantage-title">Battle-Tested Infrastructure</div>
+              <div class="advantage-desc">Load-tested, fault-tolerant, and auto-scaling systems that maintain 99.99% uptime in mission-critical environments.</div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-separator"></div>
+
+  <!-- ==================== TIMELINE ==================== -->
+  <section class="timeline-section">
+    <div class="container">
+      <div class="text-center">
+        <div class="section-label reveal">Our Journey</div>
+        <h2 class="section-title reveal reveal-delay-1">From Vision to <span class="highlight">Reality</span></h2>
+      </div>
+
+      <div class="timeline">
+        <div class="timeline-item reveal">
+          <div class="timeline-dot"></div>
+          <div class="timeline-year">Foundation</div>
+          <div class="timeline-title">Karyx is Born</div>
+          <div class="timeline-desc">Founded with the mission to bridge the gap between cutting-edge AI research and real-world enterprise deployment.</div>
+        </div>
+        <div class="timeline-item reveal reveal-delay-1">
+          <div class="timeline-dot"></div>
+          <div class="timeline-year">First Major Deployment</div>
+          <div class="timeline-title">Government AI Systems Go Live</div>
+          <div class="timeline-desc">Deployed AI-powered surveillance and data processing systems for state-level law enforcement agencies.</div>
+        </div>
+        <div class="timeline-item reveal reveal-delay-2">
+          <div class="timeline-dot"></div>
+          <div class="timeline-year">Scale & Expand</div>
+          <div class="timeline-title">Enterprise Platform Launch</div>
+          <div class="timeline-desc">Expanded into full-stack enterprise development — scalable backends, mobile apps, and custom integration platforms.</div>
+        </div>
+        <div class="timeline-item reveal reveal-delay-3">
+          <div class="timeline-dot"></div>
+          <div class="timeline-year">Today</div>
+          <div class="timeline-title">Full-Spectrum Product Agency</div>
+          <div class="timeline-desc">Operating as a complete product development powerhouse — AI, enterprise software, cloud infrastructure, and consulting under one roof.</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== NUMBERS ==================== -->
+  <section class="pillars" style="padding-bottom: 60px;">
+    <div class="container">
+      <div class="pillars-grid" style="grid-template-columns: repeat(4, 1fr);">
+        <div class="pillar-card reveal text-center" style="padding: 40px 24px; transition-delay: 0s">
+          <div style="font-family: var(--font-display); font-size: 2.5rem; font-weight: 700; background: var(--gradient-warm); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 8px;">50+</div>
+          <div style="font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1.5px;">Projects Delivered</div>
+        </div>
+        <div class="pillar-card reveal text-center" style="padding: 40px 24px; transition-delay: 0.1s">
+          <div style="font-family: var(--font-display); font-size: 2.5rem; font-weight: 700; background: var(--gradient-warm); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 8px;">99.9%</div>
+          <div style="font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1.5px;">System Uptime</div>
+        </div>
+        <div class="pillar-card reveal text-center" style="padding: 40px 24px; transition-delay: 0.2s">
+          <div style="font-family: var(--font-display); font-size: 2.5rem; font-weight: 700; background: var(--gradient-warm); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 8px;">24/7</div>
+          <div style="font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1.5px;">Production Support</div>
+        </div>
+        <div class="pillar-card reveal text-center" style="padding: 40px 24px; transition-delay: 0.3s">
+          <div style="font-family: var(--font-display); font-size: 2.5rem; font-weight: 700; background: var(--gradient-warm); -webkit-background-clip: text; -webkit-text-fill-color: transparent; background-clip: text; margin-bottom: 8px;">10+</div>
+          <div style="font-size: 0.8rem; color: var(--text-muted); text-transform: uppercase; letter-spacing: 1.5px;">Enterprise Clients</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CTA -->
+  <section class="impact-teaser" style="padding-top: 40px;">
+    <div class="container">
+      <div class="impact-teaser-inner reveal-scale text-center" style="padding: 60px;">
+        <div class="section-label" style="justify-content: center;">Ready to Build?</div>
+        <h2 class="section-title">Let's Engineer Your <span class="highlight">Next Breakthrough</span></h2>
+        <p class="section-subtitle mx-auto" style="margin-bottom: 32px;">Whether it's an AI system, enterprise platform, or digital transformation — we're ready to deliver.</p>
+        <a href="contact.html" class="btn btn-primary">Start the Conversation <span class="btn-arrow">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo"><div class="logo-icon">K</div><span>Karyx</span></div>
+          <p>End-to-end product development agency specializing in AI systems, enterprise software, and bespoke integrations.</p>
+        </div>
+        <div><h4 class="footer-heading">Navigation</h4><div class="footer-links"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Services</a><a href="case-studies.html">Case Studies</a><a href="contact.html">Contact</a></div></div>
+        <div><h4 class="footer-heading">Solutions</h4><div class="footer-links"><a href="services.html">AI Development</a><a href="services.html">Enterprise Software</a><a href="services.html">Cloud & DevOps</a><a href="services.html">Consulting</a></div></div>
+        <div><h4 class="footer-heading">Connect</h4><div class="footer-links"><a href="mailto:contact@karyx.co">contact@karyx.co</a><a href="contact.html">Request a Briefing</a></div></div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Karyx. All rights reserved.</p>
+        <div class="footer-socials">
+          <a href="#" class="footer-social-link" aria-label="LinkedIn">in</a>
+          <a href="#" class="footer-social-link" aria-label="GitHub">gh</a>
+          <a href="#" class="footer-social-link" aria-label="X / Twitter">𝕏</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

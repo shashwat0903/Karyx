@@ -1,0 +1,227 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Contact Karyx — Let's build something extraordinary together." />
+  <title>Contact — Karyx</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- Scan Lines Overlay -->
+  <div class="scan-lines"></div>
+
+  <!-- HUD Corners -->
+  <div class="hud-corner hud-corner--tl"></div>
+  <div class="hud-corner hud-corner--tr"></div>
+  <div class="hud-corner hud-corner--bl"></div>
+  <div class="hud-corner hud-corner--br"></div>
+
+  <div class="page-transition"><div class="curtain"></div><div class="curtain"></div><div class="curtain"></div><div class="curtain"></div><div class="curtain"></div></div>
+  <div class="page-loader" id="pageLoader"><div class="loader-logo">Karyx</div><div class="loader-bar"><div class="loader-bar-fill"></div></div></div>
+
+  <!-- Matrix Rain Background -->
+  <canvas class="matrix-rain" id="matrixRain"></canvas>
+
+  <div class="grid-bg"></div>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><div class="logo-icon">K</div><span>Karyx</span></a>
+      <div class="nav-links">
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="case-studies.html">Case Studies</a><a href="contact.html" class="nav-cta active">Get in Touch</a>
+      </div>
+      <div class="nav-hamburger" id="navHamburger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+  <div class="nav-mobile-overlay" id="navMobile"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="case-studies.html">Case Studies</a><a href="contact.html">Contact</a></div>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero-content">
+        <div class="section-label reveal">Get in Touch</div>
+        <h1 class="section-title reveal reveal-delay-1" style="font-size: clamp(2.4rem, 5vw, 4rem);">
+          Let's Build Something <span class="highlight">Extraordinary</span>
+        </h1>
+        <p class="section-subtitle mx-auto reveal reveal-delay-2">Tell us about your project, and we'll respond within 24 hours with a clear path forward.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Contact Section -->
+  <section class="contact-section">
+    <div class="container">
+      <div class="contact-grid">
+        <!-- Info Side -->
+        <div class="contact-info">
+          <div class="section-label reveal">Direct Lines</div>
+          <h2 class="section-title reveal reveal-delay-1" style="font-size: 1.8rem;">How to <span class="highlight">Reach Us</span></h2>
+
+          <div class="contact-info-list">
+            <div class="contact-info-item reveal reveal-delay-2">
+              <div class="contact-info-icon">✉️</div>
+              <div>
+                <div class="contact-info-label">Email</div>
+                <div class="contact-info-value">contact@karyx.co</div>
+              </div>
+            </div>
+            <div class="contact-info-item reveal reveal-delay-3">
+              <div class="contact-info-icon">🏢</div>
+              <div>
+                <div class="contact-info-label">Headquarters</div>
+                <div class="contact-info-value">India</div>
+              </div>
+            </div>
+            <div class="contact-info-item reveal reveal-delay-4">
+              <div class="contact-info-icon">⏰</div>
+              <div>
+                <div class="contact-info-label">Response Time</div>
+                <div class="contact-info-value">Within 24 hours</div>
+              </div>
+            </div>
+          </div>
+
+          <div style="margin-top: 40px;">
+            <div class="section-label reveal">What Happens Next</div>
+            <div style="margin-top: 16px;">
+              <div class="advantage-item reveal" style="margin-bottom: 12px;">
+                <div class="advantage-icon" style="font-size: 1.2rem;">1️⃣</div>
+                <div>
+                  <div class="advantage-title" style="font-size: 0.9rem;">We Review Your Brief</div>
+                  <div class="advantage-desc" style="font-size: 0.82rem;">Our team reviews your project details within 24 hours.</div>
+                </div>
+              </div>
+              <div class="advantage-item reveal reveal-delay-1" style="margin-bottom: 12px;">
+                <div class="advantage-icon" style="font-size: 1.2rem;">2️⃣</div>
+                <div>
+                  <div class="advantage-title" style="font-size: 0.9rem;">Discovery Call</div>
+                  <div class="advantage-desc" style="font-size: 0.82rem;">A focused 30-minute call to understand your requirements.</div>
+                </div>
+              </div>
+              <div class="advantage-item reveal reveal-delay-2" style="margin-bottom: 0;">
+                <div class="advantage-icon" style="font-size: 1.2rem;">3️⃣</div>
+                <div>
+                  <div class="advantage-title" style="font-size: 0.9rem;">Proposal & Roadmap</div>
+                  <div class="advantage-desc" style="font-size: 0.82rem;">You receive a detailed proposal with timeline, scope, and budget.</div>
+                </div>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form Side -->
+        <div class="contact-form-card reveal-right">
+          <h3 style="font-family: var(--font-display); font-size: 1.5rem; font-weight: 600; color: var(--text-primary); margin-bottom: 8px;">Start Your Project</h3>
+          <p style="color: var(--text-muted); font-size: 0.9rem; margin-bottom: 32px;">Fill out the form below and we'll get back to you promptly.</p>
+
+          <form onsubmit="handleFormSubmit(event)" id="contactForm">
+            <div class="form-group">
+              <input type="text" id="name" name="name" class="form-input" placeholder=" " required />
+              <label for="name" class="form-label">Full Name</label>
+            </div>
+            <div class="form-group">
+              <input type="text" id="organization" name="organization" class="form-input" placeholder=" " />
+              <label for="organization" class="form-label">Organization</label>
+            </div>
+            <div class="form-group">
+              <input type="email" id="email" name="email" class="form-input" placeholder=" " required />
+              <label for="email" class="form-label">Email Address</label>
+            </div>
+            <div class="form-group">
+              <select id="scope" name="scope" class="form-input" required>
+                <option value="" disabled selected>Select Project Scope</option>
+                <option value="ai">AI / Machine Learning System</option>
+                <option value="enterprise">Enterprise Software</option>
+                <option value="mobile">Mobile Application</option>
+                <option value="consulting">Consulting & Strategy</option>
+                <option value="integration">Custom Integration</option>
+                <option value="other">Other / Not Sure</option>
+              </select>
+              <label for="scope" class="form-label" style="transform: translateY(-24px); font-size: 0.75rem; color: var(--accent-primary);">Project Scope</label>
+            </div>
+            <div class="form-group">
+              <textarea id="message" name="message" class="form-input" rows="4" placeholder=" " required></textarea>
+              <label for="message" class="form-label">Tell us about your project</label>
+            </div>
+            <button type="submit" class="btn btn-primary" style="width: 100%; justify-content: center;">
+              Send Message
+              <span class="btn-arrow">→</span>
+            </button>
+          </form>
+
+          <div class="form-success" id="formSuccess">
+            <div style="font-size: 3rem; margin-bottom: 16px;">✓</div>
+            <h3 style="font-family: var(--font-display); font-size: 1.3rem; font-weight: 600; color: var(--text-primary); margin-bottom: 8px;">Message Received!</h3>
+            <p style="color: var(--text-muted); font-size: 0.9rem;">We'll review your project details and get back to you within 24 hours.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-separator"></div>
+
+  <!-- FAQ -->
+  <section class="services-section">
+    <div class="container">
+      <div class="text-center">
+        <div class="section-label reveal">FAQ</div>
+        <h2 class="section-title reveal reveal-delay-1">Common <span class="highlight">Questions</span></h2>
+      </div>
+      <div class="services-accordion" style="max-width: 800px; margin: 0 auto;">
+        <div class="accordion-item reveal">
+          <div class="accordion-header">
+            <div class="accordion-header-left"><h3 class="accordion-title">What kind of projects does Karyx take on?</h3></div>
+            <div class="accordion-icon">+</div>
+          </div>
+          <div class="accordion-body"><div class="accordion-content"><p class="accordion-desc">We specialize in AI systems, enterprise software, and custom integrations. Our sweet spot is complex, mission-critical projects where reliability and performance are non-negotiable — government systems, enterprise platforms, and AI products.</p></div></div>
+        </div>
+        <div class="accordion-item reveal reveal-delay-1">
+          <div class="accordion-header">
+            <div class="accordion-header-left"><h3 class="accordion-title">How long does a typical project take?</h3></div>
+            <div class="accordion-icon">+</div>
+          </div>
+          <div class="accordion-body"><div class="accordion-content"><p class="accordion-desc">Timelines vary based on complexity. A focused MVP can be ready in 6-8 weeks, while a full enterprise platform might take 3-6 months. We provide detailed timelines during our discovery phase and deliver in agile sprints with weekly updates.</p></div></div>
+        </div>
+        <div class="accordion-item reveal reveal-delay-2">
+          <div class="accordion-header">
+            <div class="accordion-header-left"><h3 class="accordion-title">Do you provide ongoing support after launch?</h3></div>
+            <div class="accordion-icon">+</div>
+          </div>
+          <div class="accordion-body"><div class="accordion-content"><p class="accordion-desc">Absolutely. We offer 24/7 production support, monitoring, and maintenance packages. We don't disappear after deployment — we stay on to ensure your system runs flawlessly and scales as your needs grow.</p></div></div>
+        </div>
+        <div class="accordion-item reveal reveal-delay-3">
+          <div class="accordion-header">
+            <div class="accordion-header-left"><h3 class="accordion-title">Can you work with our existing tech stack?</h3></div>
+            <div class="accordion-icon">+</div>
+          </div>
+          <div class="accordion-body"><div class="accordion-content"><p class="accordion-desc">Yes. We're stack-agnostic and experienced with modern frameworks and legacy systems alike. Whether it's integrating with your existing infrastructure or building from scratch, we adapt to what works best for your organization.</p></div></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><div class="nav-logo"><div class="logo-icon">K</div><span>Karyx</span></div><p>End-to-end product development agency specializing in AI systems, enterprise software, and bespoke integrations.</p></div>
+        <div><h4 class="footer-heading">Navigation</h4><div class="footer-links"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Services</a><a href="case-studies.html">Case Studies</a><a href="contact.html">Contact</a></div></div>
+        <div><h4 class="footer-heading">Solutions</h4><div class="footer-links"><a href="services.html">AI Development</a><a href="services.html">Enterprise Software</a><a href="services.html">Cloud & DevOps</a><a href="services.html">Consulting</a></div></div>
+        <div><h4 class="footer-heading">Connect</h4><div class="footer-links"><a href="mailto:contact@karyx.co">contact@karyx.co</a><a href="contact.html">Request a Briefing</a></div></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 Karyx. All rights reserved.</p><div class="footer-socials"><a href="#" class="footer-social-link" aria-label="LinkedIn">in</a><a href="#" class="footer-social-link" aria-label="GitHub">gh</a><a href="#" class="footer-social-link" aria-label="X / Twitter">𝕏</a></div></div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>

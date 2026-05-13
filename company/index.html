@@ -1,0 +1,429 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Karyx — Engineering the Future of Intelligence. End-to-end product development agency specializing in AI, enterprise software, and custom integrations." />
+  <title>Karyx — Engineering the Future of Intelligence</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <!-- Custom Cursor -->
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- Scan Lines Overlay -->
+  <div class="scan-lines"></div>
+
+  <!-- HUD Corners -->
+  <div class="hud-corner hud-corner--tl"></div>
+  <div class="hud-corner hud-corner--tr"></div>
+  <div class="hud-corner hud-corner--bl"></div>
+  <div class="hud-corner hud-corner--br"></div>
+
+  <!-- Page Transition Curtains -->
+  <div class="page-transition">
+    <div class="curtain"></div>
+    <div class="curtain"></div>
+    <div class="curtain"></div>
+    <div class="curtain"></div>
+    <div class="curtain"></div>
+  </div>
+
+  <!-- Page Loader -->
+  <div class="page-loader" id="pageLoader">
+    <div class="loader-logo">Karyx</div>
+    <div class="loader-bar"><div class="loader-bar-fill"></div></div>
+  </div>
+
+  <!-- Matrix Rain Background -->
+  <canvas class="matrix-rain" id="matrixRain"></canvas>
+
+  <!-- Grid Background -->
+  <div class="grid-bg"></div>
+
+  <!-- Floating Orbs -->
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+  <div class="orb orb-3"></div>
+
+
+
+  <!-- Navigation -->
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo">
+        <div class="logo-icon">K</div>
+        <span>Karyx</span>
+      </a>
+      <div class="nav-links">
+        <a href="index.html" class="active">Home</a>
+        <a href="about.html">About</a>
+        <a href="services.html">Services</a>
+        <a href="case-studies.html">Case Studies</a>
+        <a href="contact.html" class="nav-cta">Get in Touch</a>
+      </div>
+      <div class="nav-hamburger" id="navHamburger">
+        <span></span><span></span><span></span>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Mobile Nav -->
+  <div class="nav-mobile-overlay" id="navMobile">
+    <a href="index.html">Home</a>
+    <a href="about.html">About</a>
+    <a href="services.html">Services</a>
+    <a href="case-studies.html">Case Studies</a>
+    <a href="contact.html">Contact</a>
+  </div>
+
+  <!-- ==================== HERO ==================== -->
+  <section class="hero" id="hero">
+    <canvas class="hero-canvas" id="heroCanvas"></canvas>
+
+    <!-- Rotating Rings Decoration -->
+    <div class="hero-decoration">
+      <div class="ring hero-ring-1">
+        <div class="ring-dot"></div>
+      </div>
+      <div class="ring hero-ring-2">
+        <div class="ring-dot"></div>
+      </div>
+      <div class="ring hero-ring-3">
+        <div class="ring-dot"></div>
+      </div>
+    </div>
+
+    <div class="container">
+      <div class="hero-content">
+        <div class="hero-badge reveal">
+          <span class="status-indicator"></span>
+          <span class="dot"></span>
+          Now Deploying AI at Scale
+        </div>
+
+        <h1 class="hero-title">
+          <span class="line">Engineering the</span>
+          <span class="line"><span class="gradient-text">Future of Intelligence</span></span>
+        </h1>
+
+        <div class="tech-typing reveal reveal-delay-2">SYSTEM.STATUS: OPERATIONAL_</div>
+
+        <p class="hero-description reveal reveal-delay-3">
+          We architect, build, and deploy mission-critical AI systems and enterprise software. 
+          From agentic AI to real-time computer vision — everything under one roof.
+        </p>
+
+        <div class="hero-ctas reveal reveal-delay-4">
+          <a href="services.html" class="btn btn-primary">
+            Explore Our Solutions
+            <span class="btn-arrow">→</span>
+          </a>
+          <a href="contact.html" class="btn btn-secondary">
+            Partner With Us
+            <span class="btn-arrow">→</span>
+          </a>
+        </div>
+
+        <div class="hero-stats reveal reveal-delay-4">
+          <div class="hero-stat">
+            <div class="stat-number" data-count="50">0+</div>
+            <div class="stat-label">Projects Delivered</div>
+          </div>
+          <div class="hero-stat">
+            <div class="stat-number" data-count="99.9">0%</div>
+            <div class="stat-label">System Uptime</div>
+          </div>
+          <div class="hero-stat">
+            <div class="stat-number" data-count="10">0+</div>
+            <div class="stat-label">Enterprise Clients</div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== TRUST BANNER ==================== -->
+  <section class="trust-banner">
+    <div class="trust-label">Trusted by Government & Enterprise</div>
+    <div class="marquee-wrapper">
+      <div class="marquee-track">
+        <div class="marquee-item"><div class="trust-icon">🛡️</div>Nagaland Police</div>
+        <div class="marquee-divider"></div>
+        <div class="marquee-item"><div class="trust-icon">🛡️</div>Manipur Police</div>
+        <div class="marquee-divider"></div>
+        <div class="marquee-item"><div class="trust-icon">🏛️</div>Government of Nagaland</div>
+        <div class="marquee-divider"></div>
+        <div class="marquee-item"><div class="trust-icon">🏛️</div>Government of Manipur</div>
+        <div class="marquee-divider"></div>
+        <div class="marquee-item"><div class="trust-icon">⚙️</div>Defense & Security Agencies</div>
+        <div class="marquee-divider"></div>
+        <div class="marquee-item"><div class="trust-icon">🏢</div>Enterprise Partners</div>
+        <div class="marquee-divider"></div>
+        <!-- Duplicate for seamless scroll -->
+        <div class="marquee-item"><div class="trust-icon">🛡️</div>Nagaland Police</div>
+        <div class="marquee-divider"></div>
+        <div class="marquee-item"><div class="trust-icon">🛡️</div>Manipur Police</div>
+        <div class="marquee-divider"></div>
+        <div class="marquee-item"><div class="trust-icon">🏛️</div>Government of Nagaland</div>
+        <div class="marquee-divider"></div>
+        <div class="marquee-item"><div class="trust-icon">🏛️</div>Government of Manipur</div>
+        <div class="marquee-divider"></div>
+        <div class="marquee-item"><div class="trust-icon">⚙️</div>Defense & Security Agencies</div>
+        <div class="marquee-divider"></div>
+        <div class="marquee-item"><div class="trust-icon">🏢</div>Enterprise Partners</div>
+        <div class="marquee-divider"></div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3D SHOWCASE ==================== -->
+  <section class="showcase-3d">
+    <div class="container">
+      <div class="showcase-3d-grid">
+        <div class="showcase-3d-visual reveal-left">
+          <div class="floating-shapes scene-3d">
+            <!-- Tech Radar -->
+            <div class="floating-shape" style="top: 5%; left: 10%;">
+              <div class="tech-radar">
+                <div class="radar-sweep"></div>
+                <div class="radar-dot" style="top: 25%; left: 55%;"></div>
+                <div class="radar-dot" style="top: 60%; left: 30%;"></div>
+                <div class="radar-dot" style="top: 40%; right: 25%;"></div>
+              </div>
+            </div>
+            <!-- 3D Wireframe Sphere -->
+            <div class="floating-shape" style="top: 55%; right: 0%;">
+              <div class="sphere-wireframe" style="width: 140px; height: 140px;">
+                <div class="meridian"></div>
+                <div class="meridian"></div>
+                <div class="meridian"></div>
+              </div>
+            </div>
+            <!-- 3D Diamond -->
+            <div class="floating-shape" style="bottom: 0%; left: 50%;">
+              <div class="diamond-3d" style="width: 80px; height: 80px;"></div>
+            </div>
+          </div>
+
+          <!-- Data stream lines -->
+          <div class="data-stream" style="left: 20%; animation-delay: 0s;"></div>
+          <div class="data-stream" style="right: 30%; animation-delay: -1.5s;"></div>
+
+          <!-- Floating data points -->
+          <div class="data-point">0xAF2B</div>
+          <div class="data-point">NODE:OK</div>
+          <div class="data-point">GPU:98%</div>
+        </div>
+
+        <div class="reveal-right">
+          <div class="section-label">Our Technology</div>
+          <h2 class="section-title">Built With Cutting-Edge <span class="highlight">Architecture</span></h2>
+          <p class="section-subtitle" style="margin-bottom: 32px;">
+            We leverage the latest in distributed computing, neural networks, and cloud-native infrastructure to build systems that operate at the frontier of what's technically possible.
+          </p>
+
+          <div class="achievement-badge" style="margin-bottom: 20px;">
+            <span>🏆</span> Level 10 — Elite Engineering
+          </div>
+
+          <div class="status-grid">
+            <div class="status-item">
+              <div class="status-value">99.9%</div>
+              <div class="status-label"><span class="status-indicator"></span>Uptime</div>
+            </div>
+            <div class="status-item">
+              <div class="status-value">&lt;50ms</div>
+              <div class="status-label"><span class="status-indicator"></span>Latency</div>
+            </div>
+            <div class="status-item">
+              <div class="status-value">AES-256</div>
+              <div class="status-label"><span class="status-indicator"></span>Encrypted</div>
+            </div>
+          </div>
+
+          <div class="xp-bar" id="xpBar">
+            <div class="xp-bar-fill"></div>
+          </div>
+          <div style="display: flex; justify-content: space-between; margin-top: 8px;">
+            <span style="font-size: 0.65rem; color: var(--text-muted); font-family: 'JetBrains Mono', monospace;">TECH_STACK.load()</span>
+            <span style="font-size: 0.65rem; color: var(--accent-primary); font-family: 'JetBrains Mono', monospace;">100%</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating 3D decorations -->
+    <div class="deco-3d deco-3d-1"></div>
+    <div class="deco-3d deco-3d-2"></div>
+    <div class="deco-3d deco-3d-3"></div>
+  </section>
+
+  <div class="section-separator"></div>
+
+  <!-- ==================== VALUE PROPOSITION ==================== -->
+  <section class="pillars" id="pillars" style="position: relative;">
+    <!-- Game of Life Background -->
+    <canvas class="game-of-life-canvas" id="gameOfLifeCanvas"></canvas>
+    <div class="container">
+      <div class="text-center">
+        <div class="section-label reveal">What We Build</div>
+        <h2 class="section-title reveal reveal-delay-1">
+          Everything <span class="highlight">Under One Roof</span>
+        </h2>
+        <p class="section-subtitle mx-auto reveal reveal-delay-2">
+          We handle the entire product lifecycle — from concept and AI model training to full-stack engineering and production deployment.
+        </p>
+      </div>
+
+      <div class="pillars-grid">
+        <div class="pillar-card card-3d reveal" style="transition-delay: 0.05s">
+          <div class="pillar-icon">🧠</div>
+          <h3 class="pillar-title">AI Product Development</h3>
+          <p class="pillar-desc">Purpose-built AI systems that solve real problems — from real-time computer vision for law enforcement to predictive analytics and autonomous agent architectures.</p>
+          <div class="pillar-tags">
+            <span class="pillar-tag">Computer Vision</span>
+            <span class="pillar-tag">Agentic AI</span>
+            <span class="pillar-tag">LLM Integration</span>
+            <span class="pillar-tag">Predictive Analytics</span>
+          </div>
+        </div>
+
+        <div class="pillar-card card-3d reveal" style="transition-delay: 0.15s">
+          <div class="pillar-icon">⚡</div>
+          <h3 class="pillar-title">Enterprise Software Engineering</h3>
+          <p class="pillar-desc">Scalable, secure, and battle-tested software for organizations that can't afford downtime. Full-stack web, mobile, and backend architectures built for millions.</p>
+          <div class="pillar-tags">
+            <span class="pillar-tag">Full-Stack Apps</span>
+            <span class="pillar-tag">Scalable Backends</span>
+            <span class="pillar-tag">API Development</span>
+            <span class="pillar-tag">Mobile Apps</span>
+          </div>
+        </div>
+
+        <div class="pillar-card card-3d reveal" style="transition-delay: 0.25s">
+          <div class="pillar-icon">🔧</div>
+          <h3 class="pillar-title">Custom Configuration & Integrations</h3>
+          <p class="pillar-desc">Seamless integration of disparate systems, cloud infrastructure setup, and bespoke enterprise configurations that keep your operations running without friction.</p>
+          <div class="pillar-tags">
+            <span class="pillar-tag">System Integration</span>
+            <span class="pillar-tag">Cloud Setup</span>
+            <span class="pillar-tag">Digital Transformation</span>
+            <span class="pillar-tag">DevOps</span>
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Floating 3D decorations in pillars section -->
+    <div class="deco-3d deco-3d-1"></div>
+    <div class="deco-3d deco-3d-2"></div>
+  </section>
+
+  <!-- Animated Separator -->
+  <div class="section-separator"></div>
+
+  <!-- ==================== IMPACT TEASER ==================== -->
+  <section class="impact-teaser" style="position: relative;">
+    <div class="container">
+      <div class="impact-teaser-inner reveal-scale">
+        <div class="impact-teaser-grid">
+          <div class="impact-teaser-text">
+            <div class="section-label">Real-World Impact</div>
+            <h2 class="section-title">
+              Deployed Where It <span class="highlight">Matters Most</span>
+            </h2>
+            <p class="section-subtitle" style="margin-bottom: 32px;">
+              Our AI systems are operational in critical government and law enforcement environments — processing real-time data, enhancing security, and modernizing legacy infrastructure.
+            </p>
+            <a href="case-studies.html" class="btn btn-primary">
+              View Case Studies
+              <span class="btn-arrow">→</span>
+            </a>
+          </div>
+
+          <div class="impact-teaser-visual">
+            <div class="code-block">
+              <div class="code-dots">
+                <span></span><span></span><span></span>
+              </div>
+              <div class="code-body">
+                <div class="code-line"><span class="code-comment">// Karyx AI Pipeline — Real-time Processing</span></div>
+                <div class="code-line"><span class="code-keyword">const</span> <span class="code-func">pipeline</span> = <span class="code-keyword">new</span> <span class="code-func">KaryxPipeline</span>({</div>
+                <div class="code-line">&nbsp;&nbsp;mode: <span class="code-string">"real-time"</span>,</div>
+                <div class="code-line">&nbsp;&nbsp;modules: [<span class="code-string">"vision"</span>, <span class="code-string">"analytics"</span>],</div>
+                <div class="code-line">&nbsp;&nbsp;uptime: <span class="code-string">"99.99%"</span>,</div>
+                <div class="code-line">&nbsp;&nbsp;encryption: <span class="code-string">"AES-256-GCM"</span></div>
+                <div class="code-line">});</div>
+                <div class="code-line">&nbsp;</div>
+                <div class="code-line"><span class="code-keyword">await</span> <span class="code-func">pipeline</span>.<span class="code-func">deploy</span>({</div>
+                <div class="code-line">&nbsp;&nbsp;target: <span class="code-string">"production"</span>,</div>
+                <div class="code-line">&nbsp;&nbsp;region: <span class="code-string">"gov-secure"</span>,</div>
+                <div class="code-line">&nbsp;&nbsp;autoscale: <span class="code-keyword">true</span></div>
+                <div class="code-line">});<span class="code-cursor"></span></div>
+              </div>
+            </div>
+            <!-- 3D floating accent above code block -->
+            <div style="position: absolute; top: -30px; right: -20px; z-index: 3;" class="scene-3d">
+              <div class="diamond-3d" style="width: 50px; height: 50px;"></div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+    <div class="deco-3d deco-3d-3" style="top: 20%; left: 8%;"></div>
+  </section>
+
+  <!-- ==================== FOOTER ==================== -->
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <div class="nav-logo"><div class="logo-icon">K</div><span>Karyx</span></div>
+          <p>End-to-end product development agency specializing in AI systems, enterprise software, and bespoke integrations. Engineering the future, today.</p>
+        </div>
+        <div>
+          <h4 class="footer-heading">Navigation</h4>
+          <div class="footer-links">
+            <a href="index.html">Home</a>
+            <a href="about.html">About Us</a>
+            <a href="services.html">Services</a>
+            <a href="case-studies.html">Case Studies</a>
+            <a href="contact.html">Contact</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-heading">Solutions</h4>
+          <div class="footer-links">
+            <a href="services.html">AI Development</a>
+            <a href="services.html">Enterprise Software</a>
+            <a href="services.html">Cloud & DevOps</a>
+            <a href="services.html">Consulting</a>
+          </div>
+        </div>
+        <div>
+          <h4 class="footer-heading">Connect</h4>
+          <div class="footer-links">
+            <a href="mailto:contact@karyx.co">contact@karyx.co</a>
+            <a href="contact.html">Request a Briefing</a>
+          </div>
+        </div>
+      </div>
+      <div class="footer-bottom">
+        <p>&copy; 2026 Karyx. All rights reserved.</p>
+        <div class="footer-socials">
+          <a href="#" class="footer-social-link" aria-label="LinkedIn">in</a>
+          <a href="#" class="footer-social-link" aria-label="GitHub">gh</a>
+          <a href="#" class="footer-social-link" aria-label="X / Twitter">𝕏</a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+</body>
+</html>

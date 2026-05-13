@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <meta name="description" content="Karyx Case Studies — Real-world deployments in AI, enterprise software, and government systems." />
+  <title>Case Studies — Karyx</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+  <div class="cursor-dot"></div>
+  <div class="cursor-ring"></div>
+
+  <!-- Scan Lines Overlay -->
+  <div class="scan-lines"></div>
+
+  <!-- HUD Corners -->
+  <div class="hud-corner hud-corner--tl"></div>
+  <div class="hud-corner hud-corner--tr"></div>
+  <div class="hud-corner hud-corner--bl"></div>
+  <div class="hud-corner hud-corner--br"></div>
+
+  <div class="page-transition"><div class="curtain"></div><div class="curtain"></div><div class="curtain"></div><div class="curtain"></div><div class="curtain"></div></div>
+  <div class="page-loader" id="pageLoader"><div class="loader-logo">Karyx</div><div class="loader-bar"><div class="loader-bar-fill"></div></div></div>
+
+  <!-- Matrix Rain Background -->
+  <canvas class="matrix-rain" id="matrixRain"></canvas>
+
+  <div class="grid-bg"></div>
+  <div class="orb orb-1"></div>
+  <div class="orb orb-2"></div>
+
+  <nav class="navbar" id="navbar">
+    <div class="nav-inner">
+      <a href="index.html" class="nav-logo"><div class="logo-icon">K</div><span>Karyx</span></a>
+      <div class="nav-links">
+        <a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="case-studies.html" class="active">Case Studies</a><a href="contact.html" class="nav-cta">Get in Touch</a>
+      </div>
+      <div class="nav-hamburger" id="navHamburger"><span></span><span></span><span></span></div>
+    </div>
+  </nav>
+  <div class="nav-mobile-overlay" id="navMobile"><a href="index.html">Home</a><a href="about.html">About</a><a href="services.html">Services</a><a href="case-studies.html">Case Studies</a><a href="contact.html">Contact</a></div>
+
+  <!-- Page Hero -->
+  <section class="page-hero">
+    <div class="container">
+      <div class="page-hero-content">
+        <div class="section-label reveal">Case Studies</div>
+        <h1 class="section-title reveal reveal-delay-1" style="font-size: clamp(2.4rem, 5vw, 4rem);">
+          Deployed. Proven. <span class="highlight">Battle-Tested.</span>
+        </h1>
+        <p class="section-subtitle mx-auto reveal reveal-delay-2">Real projects with measurable impact — from AI systems protecting citizens to enterprise platforms handling millions of transactions.</p>
+      </div>
+    </div>
+  </section>
+
+  <!-- Case Studies -->
+  <section class="case-studies-section">
+    <div class="container">
+      <!-- Case Study 1 -->
+      <div class="case-card reveal">
+        <div class="case-card-inner">
+          <div class="case-card-visual">
+            <div class="case-visual-bg" style="background: linear-gradient(135deg, rgba(232,168,56,0.15), rgba(167,139,250,0.15));"></div>
+            <div class="case-visual-content">
+              <div style="font-size: 4rem; margin-bottom: 16px;">🛡️</div>
+              <div style="font-family: var(--font-display); font-size: 1.2rem; font-weight: 600; color: var(--text-primary);">AI-Powered Surveillance</div>
+            </div>
+          </div>
+          <div class="case-card-content">
+            <div class="case-tag-list">
+              <span class="case-tag">AI / ML</span>
+              <span class="case-tag">Computer Vision</span>
+              <span class="case-tag">Government</span>
+            </div>
+            <h3 class="case-title">Nagaland Police — AI Surveillance & Monitoring System</h3>
+            <p class="case-desc">Built and deployed a real-time AI-powered surveillance system for Nagaland Police. The system uses advanced computer vision for facial recognition, anomaly detection, and automated threat identification across multiple feeds simultaneously.</p>
+            <div class="case-metrics">
+              <div class="case-metric">
+                <div class="case-metric-value">Real-Time</div>
+                <div class="case-metric-label">Processing</div>
+              </div>
+              <div class="case-metric">
+                <div class="case-metric-value">99.9%</div>
+                <div class="case-metric-label">Uptime</div>
+              </div>
+              <div class="case-metric">
+                <div class="case-metric-value">Multi-Feed</div>
+                <div class="case-metric-label">Analysis</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Case Study 2 (reversed layout) -->
+      <div class="case-card reveal reveal-delay-1" style="direction: rtl;">
+        <div class="case-card-inner" style="direction: ltr;">
+          <div class="case-card-visual">
+            <div class="case-visual-bg" style="background: linear-gradient(135deg, rgba(251,113,133,0.15), rgba(110,231,183,0.15));"></div>
+            <div class="case-visual-content">
+              <div style="font-size: 4rem; margin-bottom: 16px;">⚙️</div>
+              <div style="font-family: var(--font-display); font-size: 1.2rem; font-weight: 600; color: var(--text-primary);">Technology Modernization</div>
+            </div>
+          </div>
+          <div class="case-card-content">
+            <div class="case-tag-list">
+              <span class="case-tag">Enterprise</span>
+              <span class="case-tag">Infrastructure</span>
+              <span class="case-tag">Government</span>
+            </div>
+            <h3 class="case-title">Manipur Police — Technology Infrastructure Upgrade</h3>
+            <p class="case-desc">Comprehensive technology infrastructure modernization for Manipur Police — from legacy system migration and network architecture to custom software tools for data management, reporting, and operational coordination.</p>
+            <div class="case-metrics">
+              <div class="case-metric">
+                <div class="case-metric-value">Full Stack</div>
+                <div class="case-metric-label">Modernization</div>
+              </div>
+              <div class="case-metric">
+                <div class="case-metric-value">Secure</div>
+                <div class="case-metric-label">Architecture</div>
+              </div>
+              <div class="case-metric">
+                <div class="case-metric-value">24/7</div>
+                <div class="case-metric-label">Operations</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+
+      <!-- Case Study 3 -->
+      <div class="case-card reveal reveal-delay-2">
+        <div class="case-card-inner">
+          <div class="case-card-visual">
+            <div class="case-visual-bg" style="background: linear-gradient(135deg, rgba(167,139,250,0.15), rgba(232,168,56,0.15));"></div>
+            <div class="case-visual-content">
+              <div style="font-size: 4rem; margin-bottom: 16px;">🚀</div>
+              <div style="font-family: var(--font-display); font-size: 1.2rem; font-weight: 600; color: var(--text-primary);">Enterprise Platform</div>
+            </div>
+          </div>
+          <div class="case-card-content">
+            <div class="case-tag-list">
+              <span class="case-tag">SaaS</span>
+              <span class="case-tag">Full-Stack</span>
+              <span class="case-tag">Cloud</span>
+            </div>
+            <h3 class="case-title">Enterprise Management Platform — End-to-End Development</h3>
+            <p class="case-desc">Designed and built a complete enterprise management platform from scratch — including CRM, project management, analytics dashboards, and real-time collaboration features. Deployed on auto-scaling cloud infrastructure.</p>
+            <div class="case-metrics">
+              <div class="case-metric">
+                <div class="case-metric-value">10K+</div>
+                <div class="case-metric-label">Daily Users</div>
+              </div>
+              <div class="case-metric">
+                <div class="case-metric-value">Auto-Scale</div>
+                <div class="case-metric-label">Infrastructure</div>
+              </div>
+              <div class="case-metric">
+                <div class="case-metric-value">&lt;200ms</div>
+                <div class="case-metric-label">Response Time</div>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="section-separator"></div>
+
+  <!-- CTA -->
+  <section class="impact-teaser" style="padding-top: 0;">
+    <div class="container">
+      <div class="impact-teaser-inner reveal-scale text-center" style="padding: 60px;">
+        <div class="section-label" style="justify-content: center;">Your Story, Next</div>
+        <h2 class="section-title">Let Us Build Your <span class="highlight">Success Story</span></h2>
+        <p class="section-subtitle mx-auto" style="margin-bottom: 32px;">Ready to see what Karyx can deliver for your organization? Let's talk.</p>
+        <a href="contact.html" class="btn btn-primary">Start Your Project <span class="btn-arrow">→</span></a>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand"><div class="nav-logo"><div class="logo-icon">K</div><span>Karyx</span></div><p>End-to-end product development agency specializing in AI systems, enterprise software, and bespoke integrations.</p></div>
+        <div><h4 class="footer-heading">Navigation</h4><div class="footer-links"><a href="index.html">Home</a><a href="about.html">About Us</a><a href="services.html">Services</a><a href="case-studies.html">Case Studies</a><a href="contact.html">Contact</a></div></div>
+        <div><h4 class="footer-heading">Solutions</h4><div class="footer-links"><a href="services.html">AI Development</a><a href="services.html">Enterprise Software</a><a href="services.html">Cloud & DevOps</a><a href="services.html">Consulting</a></div></div>
+        <div><h4 class="footer-heading">Connect</h4><div class="footer-links"><a href="mailto:contact@karyx.co">contact@karyx.co</a><a href="contact.html">Request a Briefing</a></div></div>
+      </div>
+      <div class="footer-bottom"><p>&copy; 2026 Karyx. All rights reserved.</p><div class="footer-socials"><a href="#" class="footer-social-link" aria-label="LinkedIn">in</a><a href="#" class="footer-social-link" aria-label="GitHub">gh</a><a href="#" class="footer-social-link" aria-label="X / Twitter">𝕏</a></div></div>
+    </div>
+  </footer>
+  <script src="js/main.js"></script>
+</body>
+</html>
